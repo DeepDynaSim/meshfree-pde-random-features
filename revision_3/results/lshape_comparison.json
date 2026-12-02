@@ -1,0 +1,25 @@
+{
+  "reference_intervals": 256,
+  "relative_l2_to_p1": {
+    "incumbent": 0.6921519914923044,
+    "proposal": 0.2229585279221974,
+    "guarded": 0.2608745973876678,
+    "reverse": 1.2044644773650963
+  },
+  "measured_squared_gain_against_p1": 0.00013311379287038805,
+  "measured_reverse_full_gain_against_p1": -0.0003146848274524156,
+  "maximum_square_change_between_quadratures": 7.047314121155779e-19,
+  "quadrature_tensor_orders": [
+    4,
+    6
+  ],
+  "flow_mL_per_min": {
+    "incumbent": 1.0937506801555101,
+    "proposal": 2.6504001219279685,
+    "guarded": 2.4961142536203176,
+    "reference_bracket": [
+      3.209858276807689,
+      3.2123043262387245
+    ]
+  }
+}

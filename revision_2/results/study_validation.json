@@ -1,0 +1,14 @@
+{
+  "study_sha256": "432a3d768b0d32f213b5ac6a66c031e281eff1888d0ae7c3c2954a233f16a46c",
+  "trials": 216,
+  "matched_information_checks": 864,
+  "analytic_method_checks": 3840,
+  "analytic_violations": 0,
+  "csv_rows": 4320,
+  "prescribed_load_reference": {
+    "cutoff": 128,
+    "continuum_absolute_l2_tail_upper": 5.3964780890286e-07,
+    "continuum_relative_l2_tail_upper": 1.3057014031564002e-05,
+    "method": "Exact trigonometric moments, outward interval pi, Parseval tail."
+  }
+}

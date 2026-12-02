@@ -1,0 +1,392 @@
+{
+  "domain": "(0,1)^2 minus the upper-right quadrant",
+  "triangulation": "Each retained cell is split southwest to northeast",
+  "fields_order": "rows are y, columns are x, absent vertices are NaN",
+  "manufactured_field": "g=(x-x^2)(y-y^2)((1/2-x)_+^2+(1/2-y)_+^2), u=g(1+x/3-y/5+xy/4)",
+  "physical_model": "Steady incompressible Newtonian fully developed flow in an idealized straight L-shaped duct",
+  "python_version": "3.9.12",
+  "numpy_version": "1.26.4",
+  "scipy_version": "1.13.1",
+  "levels": [
+    {
+      "intervals": 16,
+      "manufactured": {
+        "intervals": 16,
+        "interior_dofs": 161,
+        "boundary_vertices": 64,
+        "elements": 384,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 1.741127710242887e-15,
+        "strong_weak_load_relative_difference": 2.5932509616991194e-16,
+        "relative_l2_error": 0.04160777961943745,
+        "relative_h1_seminorm_error": 0.2344985804606929,
+        "relative_interior_nodal_l2_error": 0.00890170255849911,
+        "seconds_including_diagnostics": 0.02343929999999994
+      },
+      "duct": {
+        "intervals": 16,
+        "interior_dofs": 161,
+        "boundary_vertices": 64,
+        "elements": 384,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 3.130136338937445e-15,
+        "relative_dual_linear_residual": 4.961455162038413e-15,
+        "dyadic_fractional_bits": 40,
+        "exact_affine_mass_cross_check": true,
+        "flow": {
+          "unit_flow": 0.0129148443322471,
+          "unit_flow_exact_p1": "3635205507641/281474976710656",
+          "unit_flow_bracket_exact": [
+            "3903272192385042517815/302231454903657293676544",
+            "8296095861119434685501/604462909807314587353088"
+          ],
+          "unit_flow_bracket_width": 0.0008098949801657882,
+          "brackets": {
+            "unit_flow": [
+              0.012914844332233034,
+              0.013724739312398824
+            ],
+            "flow_m3_per_s": [
+              5.165937732893214e-08,
+              5.4898957249595295e-08
+            ],
+            "flow_mL_per_min": [
+              3.0995626397359284,
+              3.293937434975718
+            ]
+          },
+          "l2_reference_error_upper": 0.006707769045276232,
+          "relative_l2_reference_error_upper": 0.4498001095862754,
+          "scale_length_m": 0.002,
+          "dynamic_viscosity_Pa_s": 0.001,
+          "density_kg_per_m3": 1000.0,
+          "axial_length_m": 0.2,
+          "pressure_gradient_Pa_per_m": 250.0,
+          "pressure_drop_Pa": 50.0,
+          "area_m2": 3e-06,
+          "perimeter_m": 0.008,
+          "hydraulic_diameter_m": 0.0015,
+          "velocity_scale_m_per_s": 1.0,
+          "maximum_p1_velocity_m_per_s": 0.03646814998228365,
+          "mean_velocity_m_per_s": 0.017219792442996134,
+          "flow_m3_per_s": 5.16593773289884e-08,
+          "flow_mL_per_min": 3.099562639739304,
+          "reynolds_hydraulic": 25.8296886644942,
+          "mean_wall_shear_Pa_exact_balance": 0.09375,
+          "darcy_poiseuille_number": 65.33179791360233
+        },
+        "seconds_including_diagnostics": 0.006809599999999971
+      }
+    },
+    {
+      "intervals": 32,
+      "manufactured": {
+        "intervals": 32,
+        "interior_dofs": 705,
+        "boundary_vertices": 128,
+        "elements": 1536,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 6.8111091406486335e-15,
+        "strong_weak_load_relative_difference": 4.852212591476154e-16,
+        "relative_l2_error": 0.010527168565254636,
+        "relative_h1_seminorm_error": 0.11811035334979421,
+        "relative_interior_nodal_l2_error": 0.0022430430667893654,
+        "seconds_including_diagnostics": 0.04157690000000003,
+        "relative_l2_change_from_coarser": 0.03267643772257636,
+        "relative_l2_error_order": 1.982735846889062,
+        "relative_h1_seminorm_error_order": 0.9894437549630715,
+        "relative_interior_nodal_l2_error_order": 1.9886239747135295
+      },
+      "duct": {
+        "intervals": 32,
+        "interior_dofs": 705,
+        "boundary_vertices": 128,
+        "elements": 1536,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 1.2703453878585038e-14,
+        "relative_dual_linear_residual": 1.4173319039112156e-14,
+        "dyadic_fractional_bits": 40,
+        "exact_affine_mass_cross_check": true,
+        "flow": {
+          "unit_flow": 0.013237966538202528,
+          "unit_flow_exact_p1": "3726156323037/281474976710656",
+          "unit_flow_bracket_exact": [
+            "2000464943403183905297/151115727451828646838272",
+            "8155181576296590369521/604462909807314587353088"
+          ],
+          "unit_flow_bracket_width": 0.00025364964532353083,
+          "brackets": {
+            "unit_flow": [
+              0.013237966538200828,
+              0.01349161618352436
+            ],
+            "flow_m3_per_s": [
+              5.295186615280331e-08,
+              5.396646473409744e-08
+            ],
+            "flow_mL_per_min": [
+              3.1771119691681986,
+              3.2379878840458463
+            ]
+          },
+          "l2_reference_error_upper": 0.0037538842500027063,
+          "relative_l2_reference_error_upper": 0.24557843638502475,
+          "scale_length_m": 0.002,
+          "dynamic_viscosity_Pa_s": 0.001,
+          "density_kg_per_m3": 1000.0,
+          "axial_length_m": 0.2,
+          "pressure_gradient_Pa_per_m": 250.0,
+          "pressure_drop_Pa": 50.0,
+          "area_m2": 3e-06,
+          "perimeter_m": 0.008,
+          "hydraulic_diameter_m": 0.0015,
+          "velocity_scale_m_per_s": 1.0,
+          "maximum_p1_velocity_m_per_s": 0.03702926383994054,
+          "mean_velocity_m_per_s": 0.017650622050936704,
+          "flow_m3_per_s": 5.295186615281011e-08,
+          "flow_mL_per_min": 3.1771119691686067,
+          "reynolds_hydraulic": 26.475933076405056,
+          "mean_wall_shear_Pa_exact_balance": 0.09375,
+          "darcy_poiseuille_number": 63.73713043956415
+        },
+        "seconds_including_diagnostics": 0.02095340000000001,
+        "relative_l2_change_from_coarser": 0.02590020801273442
+      }
+    },
+    {
+      "intervals": 64,
+      "manufactured": {
+        "intervals": 64,
+        "interior_dofs": 2945,
+        "boundary_vertices": 256,
+        "elements": 6144,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 2.5725868390872085e-14,
+        "strong_weak_load_relative_difference": 9.470483092610324e-16,
+        "relative_l2_error": 0.002639682194998998,
+        "relative_h1_seminorm_error": 0.05916360219954681,
+        "relative_interior_nodal_l2_error": 0.0005618491515089668,
+        "seconds_including_diagnostics": 0.10092850000000009,
+        "relative_l2_change_from_coarser": 0.008237712047484021,
+        "relative_l2_error_order": 1.9956813031428489,
+        "relative_h1_seminorm_error_order": 0.9973536351488674,
+        "relative_interior_nodal_l2_error_order": 1.9972025761810568
+      },
+      "duct": {
+        "intervals": 64,
+        "interior_dofs": 2945,
+        "boundary_vertices": 256,
+        "elements": 6144,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 5.291680975864621e-14,
+        "relative_dual_linear_residual": 4.327852925293282e-14,
+        "dyadic_fractional_bits": 40,
+        "exact_affine_mass_cross_check": true,
+        "flow": {
+          "unit_flow": 0.01333448674134785,
+          "unit_flow_exact_p1": "60053189519511/4503599627370496",
+          "unit_flow_bracket_exact": [
+            "1007525332057572849841/75557863725914323419136",
+            "8110401839994386474815/604462909807314587353088"
+          ],
+          "unit_flow_bracket_width": 8.304758277030718e-05,
+          "brackets": {
+            "unit_flow": [
+              0.01333448674134521,
+              0.01341753432411552
+            ],
+            "flow_m3_per_s": [
+              5.333794696538084e-08,
+              5.367013729646208e-08
+            ],
+            "flow_mL_per_min": [
+              3.2002768179228505,
+              3.2202082377877246
+            ]
+          },
+          "l2_reference_error_upper": 0.0021479652227981718,
+          "relative_l2_reference_error_upper": 0.1395023659681601,
+          "scale_length_m": 0.002,
+          "dynamic_viscosity_Pa_s": 0.001,
+          "density_kg_per_m3": 1000.0,
+          "axial_length_m": 0.2,
+          "pressure_gradient_Pa_per_m": 250.0,
+          "pressure_drop_Pa": 50.0,
+          "area_m2": 3e-06,
+          "perimeter_m": 0.008,
+          "hydraulic_diameter_m": 0.0015,
+          "velocity_scale_m_per_s": 1.0,
+          "maximum_p1_velocity_m_per_s": 0.03724004021660221,
+          "mean_velocity_m_per_s": 0.017779315655130468,
+          "flow_m3_per_s": 5.33379469653914e-08,
+          "flow_mL_per_min": 3.200276817923484,
+          "reynolds_hydraulic": 26.6689734826957,
+          "mean_wall_shear_Pa_exact_balance": 0.09375,
+          "darcy_poiseuille_number": 63.27577629093759
+        },
+        "seconds_including_diagnostics": 0.07046130000000006,
+        "relative_l2_change_from_coarser": 0.008127229019042208
+      }
+    },
+    {
+      "intervals": 128,
+      "manufactured": {
+        "intervals": 128,
+        "interior_dofs": 12033,
+        "boundary_vertices": 512,
+        "elements": 24576,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 1.0574998343150923e-13,
+        "strong_weak_load_relative_difference": 1.8651679776775997e-15,
+        "relative_l2_error": 0.0006604140621007442,
+        "relative_h1_seminorm_error": 0.0295953801093777,
+        "relative_interior_nodal_l2_error": 0.00014052885880721486,
+        "seconds_including_diagnostics": 0.6521428000000001,
+        "relative_l2_change_from_coarser": 0.002063742418544519,
+        "relative_l2_error_order": 1.998921501729336,
+        "relative_h1_seminorm_error_order": 0.9993379079652039,
+        "relative_interior_nodal_l2_error_order": 1.9993164086949375
+      },
+      "duct": {
+        "intervals": 128,
+        "interior_dofs": 12033,
+        "boundary_vertices": 512,
+        "elements": 24576,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 2.1947546072763005e-13,
+        "relative_dual_linear_residual": 1.2082120392543896e-13,
+        "dyadic_fractional_bits": 40,
+        "exact_affine_mass_cross_check": true,
+        "flow": {
+          "unit_flow": 0.013364557416774447,
+          "unit_flow_exact_p1": "60188615802157/4503599627370496",
+          "unit_flow_bracket_exact": [
+            "4039189632215099359993/302231454903657293676544",
+            "16191213292810837912803/1208925819614629174706176"
+          ],
+          "unit_flow_bracket_width": 2.850031274989533e-05,
+          "brackets": {
+            "unit_flow": [
+              0.013364557416774097,
+              0.013393057729523993
+            ],
+            "flow_m3_per_s": [
+              5.3458229667096387e-08,
+              5.357223091809597e-08
+            ],
+            "flow_mL_per_min": [
+              3.2074937800257834,
+              3.2143338550857585
+            ]
+          },
+          "l2_reference_error_upper": 0.0012583126433154514,
+          "relative_l2_reference_error_upper": 0.08153885542416746,
+          "scale_length_m": 0.002,
+          "dynamic_viscosity_Pa_s": 0.001,
+          "density_kg_per_m3": 1000.0,
+          "axial_length_m": 0.2,
+          "pressure_gradient_Pa_per_m": 250.0,
+          "pressure_drop_Pa": 50.0,
+          "area_m2": 3e-06,
+          "perimeter_m": 0.008,
+          "hydraulic_diameter_m": 0.0015,
+          "velocity_scale_m_per_s": 1.0,
+          "maximum_p1_velocity_m_per_s": 0.037313567168894224,
+          "mean_velocity_m_per_s": 0.017819409889032595,
+          "flow_m3_per_s": 5.345822966709779e-08,
+          "flow_mL_per_min": 3.2074937800258674,
+          "reynolds_hydraulic": 26.729114833548895,
+          "mean_wall_shear_Pa_exact_balance": 0.09375,
+          "darcy_poiseuille_number": 63.133403799887304
+        },
+        "seconds_including_diagnostics": 0.2870877999999999,
+        "relative_l2_change_from_coarser": 0.0027198728940410538
+      }
+    },
+    {
+      "intervals": 256,
+      "manufactured": {
+        "intervals": 256,
+        "interior_dofs": 48641,
+        "boundary_vertices": 1024,
+        "elements": 98304,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 4.3950732557120283e-13,
+        "strong_weak_load_relative_difference": 3.804583511994293e-15,
+        "relative_l2_error": 0.00016513433044147585,
+        "relative_h1_seminorm_error": 0.014799388251627693,
+        "relative_interior_nodal_l2_error": 3.5136234879087775e-05,
+        "seconds_including_diagnostics": 2.556215,
+        "relative_l2_change_from_coarser": 0.0005162051248046506,
+        "relative_l2_error_order": 1.9997307605558314,
+        "relative_h1_seminorm_error_order": 0.9998344444489112,
+        "relative_interior_nodal_l2_error_order": 1.999834921935175
+      },
+      "duct": {
+        "intervals": 256,
+        "interior_dofs": 48641,
+        "boundary_vertices": 1024,
+        "elements": 98304,
+        "domain_area": 0.75,
+        "max_boundary_value": 0.0,
+        "relative_linear_residual": 8.995074687734613e-13,
+        "relative_dual_linear_residual": 3.556610815113816e-13,
+        "dyadic_fractional_bits": 40,
+        "exact_affine_mass_cross_check": true,
+        "flow": {
+          "unit_flow": 0.013374409486698699,
+          "unit_flow_exact_p1": "963727769289547/72057594037927936",
+          "unit_flow_bracket_exact": [
+            "4042167237642225730187/302231454903657293676544",
+            "16180990168540704837191/1208925819614629174706176"
+          ],
+          "unit_flow_bracket_width": 1.0191872629314483e-05,
+          "brackets": {
+            "unit_flow": [
+              0.013374409486698704,
+              0.01338460135932802
+            ],
+            "flow_m3_per_s": [
+              5.3497637946794814e-08,
+              5.353840543731208e-08
+            ],
+            "flow_mL_per_min": [
+              3.209858276807689,
+              3.2123043262387245
+            ]
+          },
+          "l2_reference_error_upper": 0.0007524726879249684,
+          "relative_l2_reference_error_upper": 0.048724428846378655,
+          "scale_length_m": 0.002,
+          "dynamic_viscosity_Pa_s": 0.001,
+          "density_kg_per_m3": 1000.0,
+          "axial_length_m": 0.2,
+          "pressure_gradient_Pa_per_m": 250.0,
+          "pressure_drop_Pa": 50.0,
+          "area_m2": 3e-06,
+          "perimeter_m": 0.008,
+          "hydraulic_diameter_m": 0.0015,
+          "velocity_scale_m_per_s": 1.0,
+          "maximum_p1_velocity_m_per_s": 0.03733718609328207,
+          "mean_velocity_m_per_s": 0.01783254598226493,
+          "flow_m3_per_s": 5.3497637946794794e-08,
+          "flow_mL_per_min": 3.2098582768076875,
+          "reynolds_hydraulic": 26.7488189733974,
+          "mean_wall_shear_Pa_exact_balance": 0.09375,
+          "darcy_poiseuille_number": 63.086897469315396
+        },
+        "seconds_including_diagnostics": 1.5311747000000002,
+        "relative_l2_change_from_coarser": 0.0009618742279014637
+      }
+    }
+  ]
+}

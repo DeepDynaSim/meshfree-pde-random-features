@@ -1,0 +1,22 @@
+{
+  "domain": "(0,1)^2 with the upper-right quarter removed",
+  "cases": ["manufactured", "duct"],
+  "seed": 20261129,
+  "feature_count_including_constant": 22,
+  "maximum_total_legendre_degree": 6,
+  "sobol_points": 512,
+  "incumbent_objective": "unweighted strong residual at retained Sobol points",
+  "proposal_objective": "continuous Ritz problem in the same feature coordinates",
+  "adverse_endpoint": "reflection of the proposal across the incumbent",
+  "adjoint_cell_intervals": [16, 32],
+  "projection_cells_per_half_axis": [1, 2, 4, 8, 16],
+  "theta_denominator": 16,
+  "square_root_dyadic_bits": 100,
+  "physical_duct": {
+    "outer_width_m": 0.002,
+    "length_m": 0.2,
+    "pressure_gradient_Pa_per_m": 250,
+    "viscosity_Pa_s": 0.001,
+    "density_kg_per_m3": 1000
+  }
+}

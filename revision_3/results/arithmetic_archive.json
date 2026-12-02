@@ -1,0 +1,30 @@
+{
+  "algorithm": "stdlib integer outward intervals on a 2**-240 dyadic grid",
+  "archive_sha256": "432a3d768b0d32f213b5ac6a66c031e281eff1888d0ae7c3c2954a233f16a46c",
+  "counts": {
+    "archived_adjoint_bounds": 864,
+    "archived_correlation_floors": 4320,
+    "archived_cutoffs": 864,
+    "archived_interval_enclosures": 5184,
+    "archived_progressive_decisions": 216,
+    "archived_trials": 216,
+    "finite_model_full_step_floors": 3456,
+    "finite_model_step_floors": 4320,
+    "manufactured_combined_full_step_floors": 768,
+    "manufactured_correlation_floors": 3840,
+    "manufactured_full_step_floors": 3072,
+    "manufactured_step_floors": 3840,
+    "manufactured_trials": 192,
+    "positive_manufactured_step_floors": 1537
+  },
+  "pi_enclosure": {
+    "denominator_power_of_two": 240,
+    "lower_numerator": "5550713758724461735233077129787137796835226094488409880962709825408003150",
+    "upper_numerator": "5550713758724461735233077129787137796835226094488409880962709825408003151"
+  },
+  "protocol_sha256": "8ec7f9f2e7626e3eb9d129abdf0c0c7d360ef67afaa36d26efdda80dd358fae9",
+  "python": "3.9.12",
+  "status": "passed",
+  "tolerance": 0,
+  "wall_seconds": 137.0260747
+}

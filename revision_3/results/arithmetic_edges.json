@@ -1,0 +1,31 @@
+{
+  "channel": {
+    "channel_sha256": "1d9e5540b75df004cd8e96b366524d40a80aefb1f9e8c54c0620035222c61098",
+    "counts": {
+      "archived_cutoffs": 4,
+      "archived_interval_enclosures": 12,
+      "finite_model_step_floors": 4,
+      "manufactured_step_floors": 4,
+      "positive_manufactured_step_floors": 4
+    },
+    "protocol_sha256": "a77152c49bfad144a82639e3d01c6e93830747eb13e193af46b4b2849933ed84"
+  },
+  "production_probes": {
+    "backend": "mpmath outputs compared to exact Fraction or integer-root brackets",
+    "counts": {
+      "cancellation_fixtures": 9,
+      "disjoint_with_sampled_witness": 6,
+      "finite_grid_fixtures": 18,
+      "off_grid_infeasibility_limitation": 3,
+      "stored_step_fixtures": 21
+    },
+    "limitation": "Finite grid clamping is not a general feasibility test for arbitrary radii. A shared residual guarantees feasibility in the experiment.",
+    "precision_digits": [
+      24,
+      42,
+      60
+    ]
+  },
+  "python": "3.9.12",
+  "status": "passed"
+}

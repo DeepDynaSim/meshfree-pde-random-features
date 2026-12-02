@@ -1,0 +1,7 @@
+{
+  "parent_protocol": "lshape_protocol.json",
+  "case": "manufactured_unrepresented",
+  "motivation": "The first manufactured field belongs to the frozen dictionary. This separate fixture adds a seventh-degree component above the frozen feature pool.",
+  "legendre_degree": 7,
+  "amplitude": "1/4"
+}

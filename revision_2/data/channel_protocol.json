@@ -1,0 +1,16 @@
+{
+  "case": "steady fully developed plane Poiseuille",
+  "dictionary_seed": 911,
+  "point_seed": 912,
+  "features": 10,
+  "frequency_cap": 8,
+  "samples_power": 8,
+  "training_cutoff": 4,
+  "audit_cutoffs": [2, 4, 8, 12],
+  "primary_cutoff": 8,
+  "ridge": 0.000001,
+  "strong_weight": 0.0025,
+  "reference_intervals": 64,
+  "gauss_order": 96,
+  "scope": "One-dimensional stationary reduction, displayed on a streamwise-invariant 2D strip. Separate from the 216 frozen square trials."
+}

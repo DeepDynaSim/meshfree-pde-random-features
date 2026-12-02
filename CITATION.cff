@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the Research Square preprint when using these experiments."
+type: software
+title: "Random Feature Methods for Meshfree PDE Solving: Reproducibility Code"
+authors:
+  - family-names: Uyulan
+    given-names: Caglar
+repository-code: "https://github.com/DeepDynaSim/meshfree-pde-random-features"
+preferred-citation:
+  type: unpublished
+  title: "Random Feature Methods for Meshfree PDE Solving"
+  authors:
+    - family-names: Uyulan
+      given-names: Caglar
+  year: 2026
+  doi: "10.21203/rs.3.rs-11919828/v1"
+  url: "https://www.researchsquare.com/article/rs-11919828/v1"

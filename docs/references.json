@@ -1,0 +1,223 @@
+[
+  {
+    "key": "dgm",
+    "authors": "J. Sirignano and K. Spiliopoulos",
+    "title": "DGM: A deep learning algorithm for solving partial differential equations",
+    "venue": "Journal of Computational Physics 375 (2018), 1339–1364",
+    "url": "https://doi.org/10.1016/j.jcp.2018.08.029",
+    "doi": "10.1016/j.jcp.2018.08.029"
+  },
+  {
+    "key": "rfm",
+    "authors": "J. Chen, X. Chi, W. E, and Z. Yang",
+    "title": "Bridging Traditional and Machine Learning-Based Algorithms for Solving PDEs: The Random Feature Method",
+    "venue": "Journal of Machine Learning 1(3) (2022), 268–298",
+    "url": "https://doi.org/10.4208/jml.220726",
+    "doi": "10.4208/jml.220726"
+  },
+  {
+    "key": "lagaris",
+    "authors": "I. E. Lagaris, A. Likas, and D. I. Fotiadis",
+    "title": "Artificial neural networks for solving ordinary and partial differential equations",
+    "venue": "IEEE Transactions on Neural Networks 9(5) (1998), 987–1000",
+    "url": "https://doi.org/10.1109/72.712178",
+    "doi": "10.1109/72.712178"
+  },
+  {
+    "key": "dfr",
+    "authors": "J. M. Taylor, D. Pardo, and I. Muga",
+    "title": "A Deep Fourier Residual method for solving PDEs using Neural Networks",
+    "venue": "Computer Methods in Applied Mechanics and Engineering 405 (2023), 115850",
+    "url": "https://doi.org/10.1016/j.cma.2022.115850",
+    "doi": "10.1016/j.cma.2022.115850"
+  },
+  {
+    "key": "chenprecision",
+    "authors": "J. Chen, W. E, and Y. Sun",
+    "title": "Optimization of Random Feature Method in the High-Precision Regime",
+    "venue": "Communications on Applied Mathematics and Computation 6(2) (2024), 1490–1517",
+    "url": "https://doi.org/10.1007/s42967-024-00389-8",
+    "doi": "10.1007/s42967-024-00389-8"
+  },
+  {
+    "key": "christoffel",
+    "authors": "J. Linghu and Y. Wang",
+    "title": "Residual-Christoffel Sampling for Random Feature Collocation of Linear PDEs",
+    "venue": "arXiv preprint 2607.13382v1 (2026)",
+    "url": "https://arxiv.org/abs/2607.13382v1",
+    "repository_doi": "10.48550/arXiv.2607.13382"
+  },
+  {
+    "key": "ernst",
+    "authors": "L. Ernst, N. Rekatsinas, and K. Urban",
+    "title": "A posteriori certification of PDE approximations with particular application to neural networks",
+    "venue": "arXiv preprint 2502.20336v6 (2026)",
+    "url": "https://arxiv.org/abs/2502.20336v6",
+    "repository_doi": "10.48550/arXiv.2502.20336"
+  },
+  {
+    "key": "fuhrer",
+    "authors": "T. Führer and S. Rojas",
+    "title": "A posteriori analysis of neural network approximations of partial differential equations",
+    "venue": "arXiv preprint 2507.06017v2 (2026)",
+    "url": "https://arxiv.org/abs/2507.06017v2",
+    "repository_doi": "10.48550/arXiv.2507.06017"
+  },
+  {
+    "key": "becker",
+    "authors": "R. Becker and R. Rannacher",
+    "title": "An optimal control approach to a posteriori error estimation in finite element methods",
+    "venue": "Acta Numerica 10 (2001), 1–102",
+    "url": "https://doi.org/10.1017/S0962492901000010",
+    "doi": "10.1017/S0962492901000010"
+  },
+  {
+    "key": "ritzdwr",
+    "authors": "P. Minakowski and T. Richter",
+    "title": "A priori and a posteriori error estimates for the Deep Ritz method applied to the Laplace and Stokes problem",
+    "venue": "Journal of Computational and Applied Mathematics 421 (2023), 114845",
+    "url": "https://doi.org/10.1016/j.cam.2022.114845",
+    "doi": "10.1016/j.cam.2022.114845"
+  },
+  {
+    "key": "giacomini",
+    "authors": "M. Giacomini, O. Pantz, and K. Trabelsi",
+    "title": "Certified Descent Algorithm for shape optimization driven by fully-computable a posteriori error estimators",
+    "venue": "ESAIM: Control, Optimisation and Calculus of Variations 23(3) (2017), 977–1001",
+    "url": "https://doi.org/10.1051/cocv/2016021",
+    "doi": "10.1051/cocv/2016021"
+  },
+  {
+    "key": "daniel",
+    "authors": "P. Daniel, A. Ern, I. Smears, and M. Vohralík",
+    "title": "An adaptive hp-refinement strategy with computable guaranteed bound on the error reduction factor",
+    "venue": "Computers & Mathematics with Applications 76(5) (2018), 967–983",
+    "url": "https://doi.org/10.1016/j.camwa.2018.05.034",
+    "doi": "10.1016/j.camwa.2018.05.034"
+  },
+  {
+    "key": "danielinexact",
+    "authors": "P. Daniel, A. Ern, and M. Vohralík",
+    "title": "An adaptive hp-refinement strategy with inexact solvers and computable guaranteed bound on the error reduction factor",
+    "venue": "Computer Methods in Applied Mechanics and Engineering 359 (2020), 112607",
+    "url": "https://doi.org/10.1016/j.cma.2019.112607",
+    "doi": "10.1016/j.cma.2019.112607"
+  },
+  {
+    "key": "bastidas",
+    "authors": "M. Bastidas Olivares, A. Beni Hamad, M. Vohralík, and I. Yotov",
+    "title": "A posteriori algebraic error estimates and nonoverlapping domain decomposition in mixed formulations: Energy coarse grid balancing, local mass conservation on each step, and line search",
+    "venue": "Computer Methods in Applied Mechanics and Engineering 444 (2025), 118090",
+    "url": "https://doi.org/10.1016/j.cma.2025.118090",
+    "doi": "10.1016/j.cma.2025.118090"
+  },
+  {
+    "key": "robust",
+    "authors": "A. Ben-Tal and A. Nemirovski",
+    "title": "Robust Convex Optimization",
+    "venue": "Mathematics of Operations Research 23(4) (1998), 769–805",
+    "url": "https://doi.org/10.1287/moor.23.4.769",
+    "doi": "10.1287/moor.23.4.769"
+  },
+  {
+    "key": "socp",
+    "authors": "M. S. Lobo, L. Vandenberghe, S. Boyd, and H. Lebret",
+    "title": "Applications of second-order cone programming",
+    "venue": "Linear Algebra and its Applications 284(1–3) (1998), 193–228",
+    "url": "https://doi.org/10.1016/S0024-3795(98)10032-0",
+    "doi": "10.1016/S0024-3795(98)10032-0"
+  },
+  {
+    "key": "beckenclosure",
+    "authors": "A. Beck",
+    "title": "On the convexity of a class of quadratic mappings and its application to the problem of finding the smallest ball enclosing a given intersection of balls",
+    "venue": "Journal of Global Optimization 39 (2007), 113–126",
+    "url": "https://doi.org/10.1007/s10898-006-9127-8",
+    "doi": "10.1007/s10898-006-9127-8"
+  },
+  {
+    "key": "grisvard",
+    "authors": "P. Grisvard",
+    "title": "Elliptic Problems in Nonsmooth Domains",
+    "venue": "Classics in Applied Mathematics 69, Society for Industrial and Applied Mathematics, Philadelphia (2011)",
+    "url": "https://doi.org/10.1137/1.9781611972030",
+    "doi": "10.1137/1.9781611972030"
+  },
+  {
+    "key": "mpmath",
+    "authors": "F. Johansson and contributors",
+    "title": "mpmath: A Python library for arbitrary-precision floating-point arithmetic",
+    "venue": "Software release 1.2.1 (2021)",
+    "url": "https://github.com/mpmath/mpmath/releases/tag/1.2.1"
+  },
+  {
+    "key": "orchestra",
+    "authors": "Y. Song, Y. Song, T. Pfister, and J. Yoon",
+    "title": "PaperOrchestra: A Multi-Agent Framework for Automated AI Research Paper Writing",
+    "venue": "COLM 2026 pre-proceedings (2026)",
+    "url": "https://proceedings.colm.cc/paper_files/paper/2026/hash/6546d4ab1e224ea9625c7c42ad25d6c8-Abstract-Conference.html"
+  },
+  {
+    "key": "bounja",
+    "authors": "K. Bounja, L. Laayouni, B. Achchab, and A. Sakat",
+    "title": "Reference-free logged energy-oracle recovery for neural approximations of symmetric coercive variational problems: conforming Riesz reconstruction and archive-level selection",
+    "venue": "arXiv preprint 2608.16473v4 (2026)",
+    "url": "https://arxiv.org/abs/2608.16473v4",
+    "repository_doi": "10.48550/arXiv.2608.16473"
+  },
+  {
+    "key": "pydens",
+    "authors": "A. Koryagin, R. Khudorozkov, and S. Tsimfer",
+    "title": "PyDEns: a Python Framework for Solving Differential Equations with Neural Networks",
+    "venue": "arXiv preprint 1909.11544v1 (2019)",
+    "url": "https://arxiv.org/abs/1909.11544v1",
+    "repository_doi": "10.48550/arXiv.1909.11544"
+  },
+  {
+    "key": "sciann",
+    "authors": "E. Haghighat and R. Juanes",
+    "title": "SciANN: A Keras/TensorFlow wrapper for scientific computations and physics-informed deep learning using artificial neural networks",
+    "venue": "Computer Methods in Applied Mechanics and Engineering 373 (2021), 113552",
+    "url": "https://doi.org/10.1016/j.cma.2020.113552",
+    "doi": "10.1016/j.cma.2020.113552"
+  },
+  {
+    "key": "fenics",
+    "authors": "A. Logg, K.-A. Mardal, and G. Wells (eds.)",
+    "title": "Automated Solution of Differential Equations by the Finite Element Method: The FEniCS Book",
+    "venue": "Lecture Notes in Computational Science and Engineering 84, Springer (2012)",
+    "url": "https://doi.org/10.1007/978-3-642-23099-8",
+    "doi": "10.1007/978-3-642-23099-8"
+  },
+  {
+    "key": "deville",
+    "authors": "M. O. Deville",
+    "title": "Exact Solutions of the Navier–Stokes Equations",
+    "venue": "An Introduction to the Mechanics of Incompressible Fluids, Springer (2022), 51–89",
+    "url": "https://doi.org/10.1007/978-3-031-04683-4_3",
+    "doi": "10.1007/978-3-031-04683-4_3"
+  },
+  {
+    "key": "ivdocs",
+    "authors": "mpmath contributors",
+    "title": "Contexts: Arbitrary-precision interval arithmetic",
+    "venue": "mpmath 1.2.0 documentation",
+    "url": "https://mpmath.org/doc/1.2.0/contexts.html"
+  },
+  {
+    "key": "fluxreview",
+    "authors": "F. Bertrand and D. Boffi",
+    "title": "The Prager–Synge theorem in reconstruction based a posteriori error estimation",
+    "venue": "arXiv preprint 1907.00440v1 (2019)",
+    "repository_doi": "10.48550/arXiv.1907.00440",
+    "url": "https://arxiv.org/abs/1907.00440v1"
+  },
+  {
+    "key": "ductmodel",
+    "authors": "M. K. Moharana and S. Khandekar",
+    "title": "Generalized formulation for estimating pressure drop in fully-developed laminar flow in singly and doubly connected channels of non-circular cross-sections",
+    "venue": "Computer Methods in Applied Mechanics and Engineering 259 (2013), 64–76",
+    "doi": "10.1016/j.cma.2013.03.005",
+    "url": "https://doi.org/10.1016/j.cma.2013.03.005"
+  }
+]

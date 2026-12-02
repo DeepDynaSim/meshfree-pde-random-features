@@ -1,0 +1,35 @@
+{
+  "reference_intervals": 256,
+  "production_certificate_sha256": "0339ec3e407e2ec33f818543b459b50288455719f274aca2cd712aa6c17be800",
+  "direction_norm_sq_exact": "5729743135524642017221250821271911737659293651337/65247978669287012923571009727748978520559111163084800",
+  "p1_error_direction_pairing_exact": "6116623960813461876491770498061461098364755887346142665329865983407847/53921851819996045378719925676441475540435383690993681545086502500449648640",
+  "continuum_correlation_radius_sq_upper_exact": "1120593874527537824928123094721466637812360739817354642666661098957/22537133168847326721554777099051457532002380775337767307007583085902220492800",
+  "decisions": {
+    "accepted_ritz": {
+      "alpha": 0.9008859257791685,
+      "p1_reference_gain": 0.0001331137928703899,
+      "continuum_gain_outer_interval": [
+        0.00012040879535526089,
+        0.00014581879038551887
+      ],
+      "production_gain_floor": 7.127015365931903e-05,
+      "production_floor_confirmed_by_independent_lower": true
+    },
+    "ritz_endpoint": {
+      "alpha": 1.0,
+      "p1_reference_gain": 0.00013905507608293828,
+      "continuum_gain_outer_interval": [
+        0.000124952294419277,
+        0.0001531578577465996
+      ]
+    },
+    "reflected_endpoint": {
+      "alpha": 1.0,
+      "p1_reference_gain": -0.00031468482745243776,
+      "continuum_gain_outer_interval": [
+        -0.00032878760911609907,
+        -0.00030058204578877645
+      ]
+    }
+  }
+}

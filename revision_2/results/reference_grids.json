@@ -1,0 +1,326 @@
+[
+  {
+    "case": "smooth",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.0008627999999999414,
+    "defect": 5.958938905538823e-14,
+    "exact_error": 0.00035285457998363116,
+    "change": null
+  },
+  {
+    "case": "smooth",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.0017730000000000246,
+    "defect": 2.0506429444923832e-13,
+    "exact_error": 9.111281144342675e-05,
+    "change": 0.00030503405574250895
+  },
+  {
+    "case": "smooth",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.009905500000000123,
+    "defect": 9.736274033207625e-13,
+    "exact_error": 2.129689545935959e-05,
+    "change": 7.444353631920785e-05
+  },
+  {
+    "case": "smooth",
+    "intervals": 512,
+    "nodes": 261121,
+    "seconds": 0.06275960000000014,
+    "defect": 3.744780071883763e-12,
+    "exact_error": 7.593694696231228e-06,
+    "change": 1.4581628538599985e-05
+  },
+  {
+    "case": "multiscale",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.0007086000000000592,
+    "defect": 2.416487586561733e-14,
+    "exact_error": 0.0008240941631294953,
+    "change": null
+  },
+  {
+    "case": "multiscale",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.0018074000000001256,
+    "defect": 8.737019626589088e-14,
+    "exact_error": 0.00022170150844627533,
+    "change": 0.0006877909080368866
+  },
+  {
+    "case": "multiscale",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.009936499999999793,
+    "defect": 4.0245932660183086e-13,
+    "exact_error": 4.94935293499578e-05,
+    "change": 0.00018578161703614832
+  },
+  {
+    "case": "multiscale",
+    "intervals": 512,
+    "nodes": 261121,
+    "seconds": 0.0639190999999999,
+    "defect": 1.6062529315352245e-12,
+    "exact_error": 1.764433448198699e-05,
+    "change": 3.4205817965884284e-05
+  },
+  {
+    "case": "localized",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.005262800000000123,
+    "defect": 2.1203877874123535e-14,
+    "exact_error": 0.0012948931188103512,
+    "change": null
+  },
+  {
+    "case": "localized",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.015400300000000033,
+    "defect": 8.112247710547491e-14,
+    "exact_error": 0.00032994934816502297,
+    "change": 0.0011866639201068047
+  },
+  {
+    "case": "localized",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.08539319999999995,
+    "defect": 3.2436722881734904e-13,
+    "exact_error": 7.072261838070082e-05,
+    "change": 0.00028777976810321677
+  },
+  {
+    "case": "localized",
+    "intervals": 512,
+    "nodes": 261121,
+    "seconds": 0.6270227999999998,
+    "defect": 1.247712510078546e-12,
+    "exact_error": 2.8476125483385845e-05,
+    "change": 4.797790238359802e-05
+  },
+  {
+    "case": "prescribed",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.00044909999999998007,
+    "defect": 1.1789527652212903e-13,
+    "exact_error": null,
+    "change": null
+  },
+  {
+    "case": "prescribed",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.0008873999999998716,
+    "defect": 5.422630879505923e-13,
+    "exact_error": null,
+    "change": 0.0005032253979935702
+  },
+  {
+    "case": "prescribed",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.004717199999999977,
+    "defect": 2.0720477309198664e-12,
+    "exact_error": null,
+    "change": 0.0001293501924005613
+  },
+  {
+    "case": "prescribed",
+    "intervals": 512,
+    "nodes": 261121,
+    "seconds": 0.029437099999999994,
+    "defect": 8.28715990314863e-12,
+    "exact_error": null,
+    "change": 2.905357167960778e-05
+  },
+  {
+    "case": "high_frequency",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.0009537000000001683,
+    "defect": 5.20107472273475e-15,
+    "exact_error": 0.00444958158916102,
+    "change": null
+  },
+  {
+    "case": "high_frequency",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.0024145999999998224,
+    "defect": 1.899020412275846e-14,
+    "exact_error": 0.0012770685118920653,
+    "change": 0.0038881410268275015
+  },
+  {
+    "case": "high_frequency",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.013295899999999694,
+    "defect": 8.118405738438579e-14,
+    "exact_error": 0.0002597389966738904,
+    "change": 0.0010995470137164544
+  },
+  {
+    "case": "high_frequency",
+    "intervals": 512,
+    "nodes": 261121,
+    "seconds": 0.09063640000000017,
+    "defect": 3.210365832969735e-13,
+    "exact_error": 8.994890809223152e-05,
+    "change": 0.00018795948544745117
+  },
+  {
+    "case": "mixed_sign",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.0011529000000001233,
+    "defect": 1.3563518534270434e-15,
+    "exact_error": 0.023794749046869443,
+    "change": null
+  },
+  {
+    "case": "mixed_sign",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.003182199999999913,
+    "defect": 4.595775242343665e-15,
+    "exact_error": 0.005835076568245618,
+    "change": 0.02118342340582523
+  },
+  {
+    "case": "mixed_sign",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.018552199999999797,
+    "defect": 1.869658072589291e-14,
+    "exact_error": 0.0012233249990422496,
+    "change": 0.004952225218331819
+  },
+  {
+    "case": "mixed_sign",
+    "intervals": 512,
+    "nodes": 261121,
+    "seconds": 0.1200161999999998,
+    "defect": 7.672821144042664e-14,
+    "exact_error": 0.00044639626406673793,
+    "change": 0.0008690315200174952
+  },
+  {
+    "case": "anisotropic",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.0009604000000003055,
+    "defect": 3.136213848342471e-14,
+    "exact_error": 0.0010133449777658874,
+    "change": null
+  },
+  {
+    "case": "anisotropic",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.0024584000000000827,
+    "defect": 1.0933028719977414e-13,
+    "exact_error": 0.00025994325923165784,
+    "change": 0.0008848300416562119
+  },
+  {
+    "case": "anisotropic",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.011442400000000408,
+    "defect": 4.794751451538844e-13,
+    "exact_error": 5.757365747651542e-05,
+    "change": 0.00021864604520355958
+  },
+  {
+    "case": "anisotropic",
+    "intervals": 512,
+    "nodes": 261121,
+    "seconds": 0.0917650000000001,
+    "defect": 2.007134948627693e-12,
+    "exact_error": 1.8421246552610636e-05,
+    "change": 4.240918151047698e-05
+  },
+  {
+    "case": "reaction",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.001262700000000283,
+    "defect": 9.651051010819153e-15,
+    "exact_error": 0.0018760338254259084,
+    "change": null
+  },
+  {
+    "case": "reaction",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.003540099999999935,
+    "defect": 3.641408777475442e-14,
+    "exact_error": 0.0005003164475349692,
+    "change": 0.0017202114064344253
+  },
+  {
+    "case": "reaction",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.01562890000000028,
+    "defect": 1.629152919414704e-13,
+    "exact_error": 0.00010509973550395675,
+    "change": 0.00043738292059002266
+  },
+  {
+    "case": "reaction",
+    "intervals": 512,
+    "nodes": 261121,
+    "seconds": 0.13371539999999982,
+    "defect": 6.899001983791017e-13,
+    "exact_error": 3.732758734252301e-05,
+    "change": 7.534377594808033e-05
+  },
+  {
+    "case": "variable",
+    "intervals": 32,
+    "nodes": 961,
+    "seconds": 0.0036163000000000167,
+    "defect": 6.205760762467077e-15,
+    "exact_error": 0.0042252595719859225,
+    "change": null
+  },
+  {
+    "case": "variable",
+    "intervals": 64,
+    "nodes": 3969,
+    "seconds": 0.010284200000000077,
+    "defect": 2.473547435944249e-14,
+    "exact_error": 0.0009587318801919505,
+    "change": 0.003698002723350684
+  },
+  {
+    "case": "variable",
+    "intervals": 128,
+    "nodes": 16129,
+    "seconds": 0.047758899999999826,
+    "defect": 9.613455605193224e-14,
+    "exact_error": 0.00025377759413308106,
+    "change": 0.0008833386158521225
+  },
+  {
+    "case": "variable",
+    "intervals": 256,
+    "nodes": 65025,
+    "seconds": 0.27465209999999995,
+    "defect": 3.9060186949638145e-13,
+    "exact_error": 5.34476534635789e-05,
+    "change": 0.0002195430301709313
+  }
+]

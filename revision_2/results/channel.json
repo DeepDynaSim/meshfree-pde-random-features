@@ -1,0 +1,178 @@
+{
+  "config": {
+    "case": "steady fully developed plane Poiseuille",
+    "dictionary_seed": 911,
+    "point_seed": 912,
+    "features": 10,
+    "frequency_cap": 8,
+    "samples_power": 8,
+    "training_cutoff": 4,
+    "audit_cutoffs": [
+      2,
+      4,
+      8,
+      12
+    ],
+    "primary_cutoff": 8,
+    "ridge": 1e-06,
+    "strong_weight": 0.0025,
+    "reference_intervals": 64,
+    "gauss_order": 96,
+    "scope": "One-dimensional stationary reduction, displayed on a streamwise-invariant 2D strip. Separate from the 216 frozen square trials."
+  },
+  "dictionary": [
+    [
+      2,
+      true
+    ],
+    [
+      7,
+      true
+    ],
+    [
+      3,
+      false
+    ],
+    [
+      2,
+      false
+    ],
+    [
+      4,
+      true
+    ],
+    [
+      4,
+      false
+    ],
+    [
+      3,
+      true
+    ],
+    [
+      8,
+      true
+    ],
+    [
+      6,
+      false
+    ],
+    [
+      5,
+      true
+    ]
+  ],
+  "readouts_hex": [
+    [
+      "-0x1.025020d281da5p-11",
+      "0x1.732b4830d6a0cp-4",
+      "-0x1.332dda73aab98p-12",
+      "-0x1.f4e9c797c5480p-1",
+      "0x1.16f6c7aa73b8cp-14",
+      "0x1.ad40627a62910p+0",
+      "0x1.b6001a989538bp+0",
+      "-0x1.e819f1153d92ap-18",
+      "-0x1.c126db20f5a93p-2",
+      "-0x1.135b5c8ba3696p+0"
+    ],
+    [
+      "-0x1.18a41b3a5c9fdp-13",
+      "0x1.80fbaba07eae6p-3",
+      "-0x1.086a6a08333b7p-14",
+      "-0x1.0f33fd3cea35ap+1",
+      "-0x1.9a1f0e4176ff7p-16",
+      "0x1.c0d3c9965b737p+1",
+      "0x1.ce7826578eb63p+1",
+      "-0x1.f88f627221052p-17",
+      "-0x1.d28c31c54b670p-1",
+      "-0x1.1eafbd4514b04p+1"
+    ]
+  ],
+  "cuts": {
+    "2": {
+      "alpha": 1.0,
+      "alpha_hex": "0x1.0000000000000p+0",
+      "floor": 0.0025236959982541146,
+      "theta_numerator": 0,
+      "residual_before_tail_sq": [
+        0.24356777339374933,
+        0.24356777339374938
+      ],
+      "residual_after_tail_sq": [
+        1.0340700111224443,
+        1.0340700111224448
+      ],
+      "direction_sq": [
+        0.0025072090209143374,
+        0.0025072090209143382
+      ]
+    },
+    "4": {
+      "alpha": 1.0,
+      "alpha_hex": "0x1.0000000000000p+0",
+      "floor": 0.002528117518929425,
+      "theta_numerator": 0,
+      "residual_before_tail_sq": [
+        0.24131492539085106,
+        0.24131492539085111
+      ],
+      "residual_after_tail_sq": [
+        1.0338085365978547,
+        1.033808536597855
+      ],
+      "direction_sq": [
+        0.0025072090209143374,
+        0.0025072090209143382
+      ]
+    },
+    "8": {
+      "alpha": 1.0,
+      "alpha_hex": "0x1.0000000000000p+0",
+      "floor": 0.002529021932122098,
+      "theta_numerator": 0,
+      "residual_before_tail_sq": [
+        0.24098004347311136,
+        0.24098004347311142
+      ],
+      "residual_after_tail_sq": [
+        1.0323271646383931,
+        1.0323271646383936
+      ],
+      "direction_sq": [
+        0.0025072090209143374,
+        0.0025072090209143382
+      ]
+    },
+    "12": {
+      "alpha": 1.0,
+      "alpha_hex": "0x1.0000000000000p+0",
+      "floor": 0.002529197195110642,
+      "theta_numerator": 0,
+      "residual_before_tail_sq": [
+        0.13740394653782292,
+        0.13740394653782298
+      ],
+      "residual_after_tail_sq": [
+        0.5888331905698762,
+        0.5888331905698764
+      ],
+      "direction_sq": [
+        0.0025072090209143374,
+        0.0025072090209143382
+      ]
+    }
+  },
+  "relative_l2": {
+    "incumbent": 0.5509674251885607,
+    "proposal": 0.007636042071201194,
+    "guarded": 0.007636042071201192,
+    "fd": 0.0002710260014422533
+  },
+  "observed_gain": 0.0025292232873366594,
+  "flow_rate": {
+    "exact": 0.08333333333333333,
+    "guarded": 0.08308003554414178
+  },
+  "fd_stencil_defect": 1.2939584505105858e-13,
+  "output_wall_value_max_abs": 0.0
+}
